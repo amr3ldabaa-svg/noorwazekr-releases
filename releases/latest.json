@@ -1,8 +1,8 @@
 {
-  "versionCode": 24,
-  "versionName": "0.3.3",
-  "apkUrl": "https://github.com/amr3ldabaa-svg/noorwazekr-releases/releases/download/v0.3.3/NoorWaZekr-0.3.3-release.apk",
-  "sha256": "5b3922886a6c8deaedca21faf659a5bd752a411fc30c60557090357a97da1afc",
-  "sizeBytes": 21519614,
-  "notes": "كارت الصلاة القادمة بقى على مشهد مرسوم بدل اللون السادة: سماء متدرجة، قمر أو شمس، مسجد بقباب ومآذن، تلال ونخيل — كله رسم Vector جوّه التطبيق، مفيش أي صورة خارجية ولا أصل مدفوع.\nالمشهد بيتغير لوحده مع الصلاة القادمة: الفجر = فجر، المغرب = غروب، العشاء = ليل، والباقي نهار.\nتحت المشهد تظليل متدرج عشان اسم الصلاة والعد التنازلي يفضلوا مقروءين، ومواقيت اليوم زي ما هي في صف تحته."
+  "versionCode": 25,
+  "versionName": "0.3.4",
+  "apkUrl": "https://github.com/amr3ldabaa-svg/noorwazekr-releases/releases/download/v0.3.4/NoorWaZekr-0.3.4-release.apk",
+  "sha256": "bf06fdb7f84f6a236f794f7a7cedda60527c88f4aaf6be285d51686526fcb2ad",
+  "sizeBytes": 16424853,
+  "notes": "التطبيق بقى أصغر: من ٢١٫٥ ميجا لـ١٦٫٤ ميجا. شيلنا مكتبة أيقونات ضخمة كانت بتتحمّل جوه الـAPK (أكتر من ٢٠ ميجا كود) وحطينا مكانها ٢٥ أيقونة بس اللي التطبيق بيستخدمها، وشيلنا مكتبة media3-ui اللي مكانت مستخدمة. كل الشاشات والأيقونات زي ما هي."
 }
