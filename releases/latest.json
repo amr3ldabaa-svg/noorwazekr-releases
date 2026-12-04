@@ -1,0 +1,8 @@
+{
+  "versionCode": 10,
+  "versionName": "0.1.9",
+  "apkUrl": "https://github.com/amr3ldabaa-svg/noorwazekr-releases/releases/download/v0.1.9/NoorWaZekr-0.1.9-release.apk",
+  "sha256": "2822a52e50e9d2cf39fae1846fbab7a0471ed740dbaaa24f8d59605d32893978",
+  "sizeBytes": 21411839,
+  "notes": "أول نسخة فيها التحديث الذاتي: التطبيق بيتحقق من نسخة جديدة مرة كل يوم، ينزّلها في الخلفية، ويطلعلك إشعار تدوس عليه فيفتح التثبيت. وفي الإعدادات زر «تحقق من التحديث»."
+}
