@@ -1,8 +1,9 @@
 {
-  "versionCode": 25,
-  "versionName": "0.3.4",
-  "apkUrl": "https://github.com/amr3ldabaa-svg/noorwazekr-releases/releases/download/v0.3.4/NoorWaZekr-0.3.4-release.apk",
-  "sha256": "bf06fdb7f84f6a236f794f7a7cedda60527c88f4aaf6be285d51686526fcb2ad",
-  "sizeBytes": 16424853,
-  "notes": "التطبيق بقى أصغر: من ٢١٫٥ ميجا لـ١٦٫٤ ميجا. شيلنا مكتبة أيقونات ضخمة كانت بتتحمّل جوه الـAPK (أكتر من ٢٠ ميجا كود) وحطينا مكانها ٢٥ أيقونة بس اللي التطبيق بيستخدمها، وشيلنا مكتبة media3-ui اللي مكانت مستخدمة. كل الشاشات والأيقونات زي ما هي."
+  "versionCode": 26,
+  "versionName": "0.3.5",
+  "apkUrl": "https://github.com/amr3ldabaa-svg/noorwazekr-releases/releases/download/v0.3.5/NoorWaZekr-0.3.5-release.apk",
+  "sha256": "d35073c012495783fe8a9ce0f78c3ebf03fcf646b8edf470111f1d813612a595",
+  "mirrors": [],
+  "sizeBytes": 16425553,
+  "notes": "تجهيز التحديث الذاتي لمصادر أسرع: التطبيق بقى بيقرأ من ملف الإصدار قايمة عناوين مرتّبة (كلاودفلير الأول وبعده الاحتياطي)، وبينزّل من أول عنوان شغّال. لو التنزيل فشل أو الملف مش مطابق للـSHA-256، بينتقل تلقائيًا للعنوان اللي بعده قبل ما يقول للمستخدم إن فيه مشكلة. التحقق من البصمة شغّال على أي مصدر. باقي التطبيق زي ما هو."
 }
