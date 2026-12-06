@@ -1,9 +1,9 @@
 {
-  "versionCode": 30,
-  "versionName": "0.3.9",
-  "apkUrl": "https://github.com/amr3ldabaa-svg/noorwazekr-releases/releases/download/v0.3.9/NoorWaZekr-0.3.9-release.apk",
-  "sha256": "501bf1f8e68284c7fe44a5f88966ba97839bb605499876999aad1fa8f53eee15",
+  "versionCode": 31,
+  "versionName": "0.3.10",
+  "apkUrl": "https://github.com/amr3ldabaa-svg/noorwazekr-releases/releases/download/v0.3.10/NoorWaZekr-0.3.10-release.apk",
+  "sha256": "c3615ebb58d7abf248c8b117adedeaf492057fe4146db7a46a60eefa8d3558a6",
   "mirrors": [],
-  "sizeBytes": 16519084,
-  "notes": "قصص الصحابة بالإسناد: ٣٠ قصة عن ٢٥ صحابي من الصحيحين، النص والسند كما وردا، والمرجع بالكتاب والرقم، والترجمة في تاب منفصل. التابعون والعلماء تراجم بس."
+  "sizeBytes": 16525728,
+  "notes": "الأذان بيفتح شاشة كاملة زي المكالمة فيها زرار إيقاف كبير، وبيشتغل على مسار صوت المنبه مش الميديا، والافتراضي بقى أذان كامل لكل الصلوات بدل تنبيه."
 }
