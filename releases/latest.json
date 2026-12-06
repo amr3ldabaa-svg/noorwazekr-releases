@@ -1,9 +1,9 @@
 {
-  "versionCode": 29,
-  "versionName": "0.3.8",
-  "apkUrl": "https://github.com/amr3ldabaa-svg/noorwazekr-releases/releases/download/v0.3.8/NoorWaZekr-0.3.8.apk",
-  "sha256": "65bcc24416955323398641e30aaba2d45503a78b838f295fb59d25d28a41681b",
+  "versionCode": 30,
+  "versionName": "0.3.9",
+  "apkUrl": "https://github.com/amr3ldabaa-svg/noorwazekr-releases/releases/download/v0.3.9/NoorWaZekr-0.3.9-release.apk",
+  "sha256": "501bf1f8e68284c7fe44a5f88966ba97839bb605499876999aad1fa8f53eee15",
   "mirrors": [],
-  "sizeBytes": 16484189,
-  "notes": "كارت ذكر بيطلعلك كل فترة وبيتغير، كل الأوقات بقت ١٢ ساعة (العشاء ٦:١٧ م)، إشعار بعد كل صلاة بيسألك «هل صليت؟» بزرارين صليت/لسه بيتسجلوا في تتبّع الصلاة، وزرار إيقاف الأذان في الإشعار وفي الرئيسية، وإصلاح العنوان الطويل في صفحة الترجمة، والسبحة العائمة بتختفي وأنت جوه التطبيق."
+  "sizeBytes": 16519084,
+  "notes": "قصص الصحابة بالإسناد: ٣٠ قصة عن ٢٥ صحابي من الصحيحين، النص والسند كما وردا، والمرجع بالكتاب والرقم، والترجمة في تاب منفصل. التابعون والعلماء تراجم بس."
 }
