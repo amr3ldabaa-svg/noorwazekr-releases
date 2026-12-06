@@ -1,9 +1,9 @@
 {
-  "versionCode": 31,
-  "versionName": "0.3.10",
-  "apkUrl": "https://github.com/amr3ldabaa-svg/noorwazekr-releases/releases/download/v0.3.10/NoorWaZekr-0.3.10-release.apk",
-  "sha256": "c3615ebb58d7abf248c8b117adedeaf492057fe4146db7a46a60eefa8d3558a6",
+  "versionCode": 32,
+  "versionName": "0.3.11",
+  "apkUrl": "https://github.com/amr3ldabaa-svg/noorwazekr-releases/releases/download/v0.3.11/NoorWaZekr-0.3.11-release.apk",
+  "sha256": "06f6dcf80c58ff0fb5e42075f1102599860cb43ca8dff71ea56953d9661471d6",
   "mirrors": [],
-  "sizeBytes": 16525728,
-  "notes": "الأذان بيفتح شاشة كاملة زي المكالمة فيها زرار إيقاف كبير، وبيشتغل على مسار صوت المنبه مش الميديا، والافتراضي بقى أذان كامل لكل الصلوات بدل تنبيه."
+  "sizeBytes": 16534188,
+  "notes": "بطاقات طايرة فوق أي تطبيق: كارت الصلاة بعد كل صلاة (اسم الصلاة، «هل صليت على وقتها؟»، علامة صح بتسجل إنك صليت، وX بتقفل من غير ما تسجل)، وكارت الذكر بلون دافي فيه زرارين. بتظهر فوق التطبيقات التانية بإذن الظهور اللي التطبيق بيطلبه أصلاً، وبتختفي لوحدها. ولو الإذن مش ممنوح، الإشعار القديم بيشتغل زي ما هو. وكمان: تذكير الصيام — كارت بيفكرك بصيام الاثنين والخميس من بدرى ليلة قبلها، وتقدر تقفله من الإعدادات."
 }
