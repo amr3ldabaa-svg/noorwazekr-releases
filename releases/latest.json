@@ -1,9 +1,9 @@
 {
-  "versionCode": 33,
-  "versionName": "0.3.12",
-  "apkUrl": "https://github.com/amr3ldabaa-svg/noorwazekr-releases/releases/download/v0.3.12/NoorWaZekr-0.3.12-release.apk",
-  "sha256": "c353b0b2bcede36bcf5c45a9511ff43c1cf201ee6b89a244af61f1dec9495a83",
+  "versionCode": 34,
+  "versionName": "0.3.13",
+  "apkUrl": "https://github.com/amr3ldabaa-svg/noorwazekr-releases/releases/download/v0.3.13/NoorWaZekr-0.3.13-release.apk",
+  "sha256": "44f6f5ea0ed206a93bb738f32747afe76ed2f22ef881bcbefc73c16807bbe9ab",
   "mirrors": [],
-  "sizeBytes": 10496652,
-  "notes": "تصغير حجم التطبيق من 16.5 إلى 10.5 ميجا من غير ما يتشال أي حاجة: اتشال بس كود المكتبات اللي مش مستخدم. كل الميزات زي ما هي: الأذان والبطاقات والقصص والراديو والتحديث."
+  "sizeBytes": 10499944,
+  "notes": "وردي اليوم بقى تحت بعض في برواز واحد كبير، كل ورد في سطر فيه الدايرة والعدد. التاريخ فوق بقى فيه اسم اليوم (الأحد ٦ ديسمبر) وتحته الهجري، والشروق على الشمال، وصفوف الصلوات الخمس بقت أوسع. وفي آخر «المزيد»: تقييم التطبيق وتفاصيل البرنامج."
 }
