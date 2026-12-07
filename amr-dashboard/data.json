@@ -1,10 +1,10 @@
 {
-  "version": 2,
+  "version": 5,
   "updated": "2026-12-07T23:10:00+02:00",
   "snapshot": "2026-12-07T22:32:00+02:00",
   "counts": {
     "projects": 9,
-    "open": 13,
+    "open": 15,
     "late": 1,
     "waiting": 7,
     "done7": 8,
