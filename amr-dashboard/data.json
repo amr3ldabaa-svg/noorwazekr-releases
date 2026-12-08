@@ -1,6 +1,6 @@
 {
-  "version": 9,
-  "updated": "2026-12-07T23:32:00+02:00",
+  "version": 10,
+  "updated": "2026-12-08T11:13:08+02:00",
   "snapshot": "2026-12-07T22:32:00+02:00",
   "counts": {
     "projects": 7,
@@ -9,6 +9,11 @@
     "waiting": 7,
     "done7": 8,
     "added7": 19,
-    "missions": { "total": 17, "decision": 6, "active": 6, "done": 5 }
+    "missions": {
+      "total": 17,
+      "decision": 6,
+      "active": 6,
+      "done": 5
+    }
   }
 }
