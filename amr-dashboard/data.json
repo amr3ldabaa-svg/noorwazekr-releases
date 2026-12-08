@@ -1,19 +1,16 @@
 {
-  "version": 11,
+  "version": 12,
   "updated": "2026-12-07T23:32:00+02:00",
   "snapshot": "2026-12-07T22:32:00+02:00",
-  "counts": {
-    "projects": 7,
-    "open": 13,
-    "late": 1,
-    "waiting": 7,
-    "done7": 8,
-    "added7": 19,
-    "missions": {
-      "total": 17,
-      "decision": 6,
-      "active": 6,
-      "done": 5
-    }
-  }
+  "bosta": {
+    "total": 20,
+    "onBosta": 15,
+    "notSent": 5,
+    "codes": {
+      "201": 15,
+      "none": 5
+    },
+    "computedAt": "2026-12-08T11:23:30+02:00"
+  },
+  "fetched_at": "2026-12-08T11:23:30+02:00"
 }
